@@ -1,7 +1,6 @@
---- gitignore-templates.nvim
---- Fetch, cache, and apply .gitignore templates from github/gitignore.
----
 --- @module gitignore-templates
+--- gitignore-templates.nvim - Fetch any .gitignore template on the fly
+--- Fetch, cache, and apply .gitignore templates from github/gitignore.
 
 local M = {}
 
