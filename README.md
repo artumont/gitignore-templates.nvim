@@ -14,7 +14,7 @@ Configure with `lazy.nvim`:
 }
 ```
 
-## Setup
+## Configuration
 
 ```lua
 require("gitignore-templates").setup({
