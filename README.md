@@ -2,15 +2,27 @@
 
 Neovim plugin to fetch, cache, and apply `.gitignore` templates from the official [github/gitignore](https://github.com/github/gitignore) repository.
 
-## Usage
+## Installation 
 
-Configure with `lazy.nvim`:
+### [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
 {
   "artumont/gitignore-templates.nvim",
-  cmd = { "Gitignore", "GitignoreUpdate", "GitignoreClear" },
-  opts = {},
+  config = function()
+    require("gitignore-templates").setup()
+  end,
+}
+```
+
+### [packer.nvim](https://github.com/wbthomason/packer.nvim)
+
+```lua
+use {
+  "artumont/gitignore-templates.nvim",
+  config = function()
+    require("gitignore-templates").setup()
+  end,
 }
 ```
 
