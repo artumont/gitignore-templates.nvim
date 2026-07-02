@@ -1,7 +1,7 @@
 *gitignore-templates.txt*  Fetch and apply .gitignore templates from GitHub
 
 Author: artumont
-License: MIT
+License: APACHE 2.0
 
 ==============================================================================
 CONTENTS                                        *gitignore-templates-contents*
