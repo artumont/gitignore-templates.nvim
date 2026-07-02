@@ -4,7 +4,7 @@ Neovim plugin to fetch, cache, and apply `.gitignore` templates from the officia
 
 ## Installation 
 
-### Using [lazy.nvim](https://github.com/folke/lazy.nvim)
+Using [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
 {
@@ -15,7 +15,7 @@ Neovim plugin to fetch, cache, and apply `.gitignore` templates from the officia
 }
 ```
 
-### Using [packer.nvim](https://github.com/wbthomason/packer.nvim)
+Using [packer.nvim](https://github.com/wbthomason/packer.nvim)
 
 ```lua
 use {
